@@ -1,5 +1,15 @@
+import React from 'react';
+import { CssBaseline, Container } from '@mui/material';
+
+import { Playground } from './components/playground';
+
 export function App() {
     return (
-        <div>123</div>
+        <>
+            <CssBaseline />
+            <Container>
+                <Playground />
+            </Container>
+        </>
     );
 }

@@ -4,7 +4,7 @@ import { Box, TextField, Typography } from '@mui/material';
 import { SmartBlock } from '../smart-block';
 
 export const Playground: React.FC = () => {
-    const [text, setText] = useState('Пример текста');
+    const [text, setText] = useState('Drinking water isn\'t just about quenching ');
     const [indicatorValue, setIndicatorValue] = useState(1);
 
     return (

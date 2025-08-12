@@ -73,7 +73,7 @@ export function useBlockMetrics(
                     const lastRect = rects[rects.length - 1];
                     const containerRect = containerEl.getBoundingClientRect();
                     const indicatorWidth = indicatorRef.current.getBoundingClientRect().width;
-                    const gap = 12;
+                    const gap = 20;
 
                     // вычисляем правую границу последней линии относительно контейнера
                     const lastLineRight = lastRect.right - containerRect.left;

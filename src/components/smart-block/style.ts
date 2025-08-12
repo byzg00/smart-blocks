@@ -41,17 +41,18 @@ export const wrapperSx = (params: {
         alignItems = 'stretch';
     }
 
-    const indicatorOffsetY = getIndicatorOffsetY(params);
+    // const indicatorOffsetY = getIndicatorOffsetY(params);
     return {
         border: '1px solid #ccc',
         borderRadius: 2,
         display: 'flex',
         flexDirection: mode === 'image-left' ? 'row' : 'column',
         alignItems,
-        p: `${verticalPadding}px`,
-        pb: `${verticalPadding + indicatorOffsetY}px`,
+        py: `${verticalPadding}px`,
+        px: '16px',
+        // pb: `${verticalPadding + indicatorOffsetY}px`,
         position: 'relative',
-        maxWidth: 400,
+        maxWidth: 345,
         backgroundColor: '#fff',
     };
 };
